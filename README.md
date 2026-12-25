@@ -4,7 +4,7 @@ A versioned, policy-driven guardrails layer that sits between users and an LLM. 
 round-trip (`/v1/chat`), or any endpoint you already have (`/v1/guard/{input,context,output}`).
 
 - **Input:** prompt injection, jailbreaks, PII detection and reversible redaction, pasted-secret redaction, topic deny-list
-- **Context:** indirect prompt injection in retrieved documents (a poisoned document is dropped; the request still completes)
+- **Context:** indirect prompt injection in retrieved documents (a poisoned document is dropped; the request still complets)
 - **Output:** JSON-schema validation with local and LLM repair, grounding (hallucination) against the provided context, toxicity, PII leaks, secret leaks, and system-prompt leaks (a per-request canary token plus n-gram overlap)
 - **Rollout:** every check can run `off | shadow | enforce`, `blocking` or async, fail-open or fail-closed, all set in versioned YAML
 - **Evidence:** a hand-written red-team and false-positive suite runs in CI and blocks a PR that regresses

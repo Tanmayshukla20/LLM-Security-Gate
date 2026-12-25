@@ -106,6 +106,6 @@ def build_app() -> FastAPI:
         return FileResponse(Path(__file__).parent / "static" / "index.html")
 
     return app
-
+#this one 
 
 app = build_app()

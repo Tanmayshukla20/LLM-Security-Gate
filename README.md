@@ -25,30 +25,12 @@ Checks can be configured independently, allowing the service to observe a detect
 ## 2. How It Works
 
 <p align="center">
-  <img ="LLM Security Gate Lifecycle.png"
+  <img src="./LLM%20Security%20Gate%20Lifecycle.png"
        width="100%"
        alt="LLM Security Gate Request Lifecycle">
 </p>
 
-```mermaid
-flowchart TD
-    A([Client Request]) --> B[FastAPI Guardrail Endpoint]
-    B --> C[Input Security Checks]
-    C --> D{Input Allowed?}
-    D -- No --> X[Block or Redact]
-    D -- Yes --> E[Retrieve Knowledge-Base Documents]
-    E --> F[Context Security Checks]
-    F --> G[Remove Unsafe Documents]
-    G --> H[Call Upstream LLM]
-    H --> I[Output Security Checks]
-    I --> J{Output Allowed?}
-    J -- No --> K[Block, Redact or Repair]
-    J -- Yes --> L[Return Response]
-    X --> M[Decision Log and Metrics]
-    K --> M
-    L --> M
-    M --> N[Prometheus / Grafana / Langfuse]
-```
+
 
 ### Request lifecycle
 

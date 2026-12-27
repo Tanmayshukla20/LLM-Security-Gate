@@ -8,7 +8,6 @@
 ![Policies](https://img.shields.io/badge/Policies-YAML-6B7280)
 ![CI](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF)
 
-> **Project status: Completed.** The implementation includes a working guardrail service, configurable policy profiles, evaluation datasets, regression checks and observability integrations. The reported measurements are tied to the benchmark setup described below and should not be treated as universal production guarantees.
 
 ## 1. Overview
 
